@@ -1,0 +1,10 @@
+[cerebrium.hardware]
+compute = "CPU"
+memory = 16.0
+cpu = 16
+
+[cerebrium.deployment]
+python_version = "3.11"
+
+[cerebrium.dependencies.apt]
+wget = "latest"
